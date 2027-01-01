@@ -45,7 +45,7 @@ jobs:
           version: ${{ matrix.staticcheck }}
           install-go: false
           working-directory: modules/${{ matrix.module }}
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         if: matrix.golangci
         with:
           version: v2.14.0
